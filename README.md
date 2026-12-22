@@ -52,6 +52,13 @@ I co-led a study combining GWAS, soil nitrogen associations, and population diff
 
 [Manuscript and analysis code](https://github.com/nirwan1265/Grain_Nitrogen) · `Co-first author` `Population genomics` `GWAS`
 
+### 📚 More publications
+
+Explore my full publication record, research contributions, and citations on Google Scholar.
+
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-View_All_Publications-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=CeCvN_8AAAAJ&hl=en&oi=ao)
+
+
 ## 🤖 Agentic AI & LLM development
 
 ### 🔮 [BioCore](https://nirwantandukar-biocore.share.connect.posit.cloud/)
