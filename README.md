@@ -1,56 +1,85 @@
-<img src="./nirwan.svg" width="100%" alt="Nirwan Tandukar, PhD — Statistical genetics and computational biology">
+## 🧬 Scientific Software & Packages
 
-**Namaste 🙏 I’m Nirwan**, a postdoctoral researcher in the Rellán-Álvarez Lab at NC State, where I earned my PhD in Genetics and Genomics.
+*Building open-source computational tools for genetics, genomics, and biological discovery.*
 
-I build tools to answer questions that come up in my own research. Which genes help explain why two sorghum lines have different lipid profiles? Can a model trained on one plant population predict traits in another?
+| Package | Language | Description |
+| :--- | :---: | :--- |
+| [**CATFISH**](https://github.com/nirwan1265/CATFISH) | ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) | LD-aware pathway association testing and candidate-gene prioritization with family-wise error control. Benchmarked across **20+ human and crop datasets**. |
+| [**Predictotype**](https://github.com/nirwan1265/Predictotype) | ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) | Genomic prediction framework integrating **9 statistical, machine learning, and deep learning algorithms** across four plant species. |
+| [**CORGI**](https://github.com/nirwan1265/CORGI) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Adaptive ensemble framework for gene regulatory network inference using human and plant transcriptomic data. |
+| [**PlantSegmenter**](https://github.com/nirwan1265/Image-Segmentation) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | AI-powered desktop application for image-based phenotyping using SAM2 and U-Net, featuring custom model training, interactive mask editing, and batch processing. |
+| [**kintro & kintro-QTL**](https://github.com/nirwan1265/BZea_genotyping) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Alignment-free introgression detection and kinship-aware QTL mapping using k-mers and hidden Markov models. Identified **81 QTL across 12 traits**. |
 
-[**Try BioCore ↗**](https://nirwantandukar-biocore.share.connect.posit.cloud/) · [Research on ORCID](https://orcid.org/0000-0001-7769-5304) · [Email me](mailto:tandukar.nirwan@gmail.com)
+---
 
-## Featured projects
+## 📄 Research & Publications
 
-### 🌾 [SoLD · The Sorghum Lipid Database](https://github.com/nirwan1265/SoLD_paper)
+*Exploring the genetic architecture of complex biological traits through statistical genetics, population genomics, and multi-omics.*
 
-How much of the variation in sorghum lipids comes from genetics, and how much depends on field conditions? I curated **266 lipid traits** across two field conditions and led the genome-wide association studies (GWAS) to identify candidate genes.
+### 🌾 SoLD — The Sorghum Lipid Database
 
-[Manuscript and analysis code](https://github.com/nirwan1265/SoLD_paper) · `Lipidomics` `Phenotype QC` `GWAS`
+![First Author](https://img.shields.io/badge/First_Author-7C3AED?style=flat-square)
+![Status](https://img.shields.io/badge/The_Plant_Genome-Minor_Revision-A78BFA?style=flat-square)
 
-### 🧬 [CATFISH](https://github.com/nirwan1265/CATFISH)
+Population-scale lipidomics linking environmental and genetic variation in the Sorghum Association Panel.
 
-A GWAS can flag thousands of variants. I built CATFISH to help researchers decide which pathways and genes to investigate next. It combines five pathway tests, accounts for correlations among genetic variants, and controls the family-wise error rate. I benchmarked it on **20+ human and crop datasets**.
+- **266 lipid phenotypes** across two field environments.
+- Genome-wide association studies and candidate-gene prioritization.
+- Integration of lipidomics, genetics, and environmental variation.
 
-[R package](https://github.com/nirwan1265/CATFISH) · `Summary statistics` `Linkage disequilibrium` `Westfall–Young`
+[![Repository](https://img.shields.io/badge/Manuscript_%26_Code-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nirwan1265/SoLD_paper)
 
-### 🌱 [Predictotype](https://github.com/nirwan1265/Predictotype)
+### 🌽 Genetic Architecture of Maize Nitrogen Metabolism
 
-How well does a prediction model travel from one population to another? Predictotype compares **nine models** on the same genomic data, from statistical methods to neural networks. It keeps model tuning inside the training set so the test data stay independent.
+![Co-first Author](https://img.shields.io/badge/Co--first_Author-7C3AED?style=flat-square)
+![Status](https://img.shields.io/badge/Plant_Physiology-In_Review-A78BFA?style=flat-square)
 
-[R package and benchmarks](https://github.com/nirwan1265/Predictotype) · `Genomic prediction` `Machine learning` `Deep learning`
+Integrating natural variation, soil nitrogen associations, and population differentiation to identify candidate genes underlying maize nitrogen metabolism.
 
-### 🔮 [BioCore](https://nirwantandukar-biocore.share.connect.posit.cloud/)
+- **282 inbred lines and 3,107 landraces**.
+- Up to **4.2 million SNPs**.
+- Integration of GWAS, environmental associations, and population genomics.
 
-Start with a research question in plain English. BioCore draws on published studies to suggest a design, then lets you simulate data and try the analysis before collecting a sample. I fine-tuned a language model to turn questions into structured study inputs.
+[![Repository](https://img.shields.io/badge/Manuscript_%26_Code-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nirwan1265/Grain_Nitrogen)
 
-[Open the app](https://nirwantandukar-biocore.share.connect.posit.cloud/) · [Shiny interface](https://github.com/nirwan1265/biocore-app) · `R` `Shiny` `Qwen2.5` `LoRA`
+---
 
-## More research and software
+## 🤖 Agentic AI & LLM Development
 
-| Project | What I worked on |
-| --- | --- |
-| [Maize nitrogen](https://github.com/nirwan1265/Grain_Nitrogen) | Co-led a study combining genetic associations, soil nitrogen data, and population differences across **282 inbred lines and 3,107 landraces**. |
-| [kintro & kintro-QTL](https://github.com/nirwan1265/BZea_genotyping) | Tracked teosinte DNA in maize and mapped **81 QTL across 12 traits**, including a flowering-time region near *CCT10*. |
-| [PlantSegmenter](https://github.com/nirwan1265/Image-Segmentation) | Built a desktop app for measuring plant traits from images. Users can correct masks, train custom models, and process images in batches. |
-| [CORGI](https://github.com/nirwan1265/CORGI) | Built a Python toolkit that selects and combines algorithms to infer gene regulatory networks from expression data. |
+<div align="center">
 
-## Skills & tools
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24113F,50:6D28D9,100:A78BFA&height=120&text=BioCore&fontSize=48&fontColor=FFFFFF&desc=AI-Powered%20Scientific%20Discovery&descSize=15&descAlignY=80" width="100%" alt="BioCore"/>
 
-<img src="./tools.svg" width="100%" alt="R, Python, Shiny, Bash, Linux, Git, Docker, Nextflow, AWS and HPC">
+![LLM](https://img.shields.io/badge/LLM-Qwen2.5-7C3AED?style=for-the-badge)
+![LoRA](https://img.shields.io/badge/Fine--tuning-LoRA-8B5CF6?style=for-the-badge)
+![Shiny](https://img.shields.io/badge/R-Shiny-A78BFA?style=for-the-badge&logo=r&logoColor=white)
 
-- **Statistical genetics** · GWAS, fine-mapping, pathway analysis, genomic prediction · `PLINK` `GEMMA` `MAGMA` `SuSiE`
-- **Statistical methods** · Mixed models, Bayesian inference, hidden Markov models, permutation tests
-- **Machine learning** · Trait prediction, image segmentation, language model fine-tuning · `XGBoost` `SAM2` `U-Net` `LoRA`
+**From a research question to a complete experimental study.**
 
-## GitHub activity
+</div>
 
-[![2,029 commits in 2026 through December 22. November was the busiest month with 503 commits.](./commits.svg)](https://github.com/nirwan1265?tab=overview&from=2026-01-01&to=2026-12-31)
+BioCore is an LLM-powered research platform that transforms natural-language scientific questions into literature-grounded experimental designs, simulations, and statistical analyses.
 
-I’d love to hear from you if you’re working on statistical genetics, plant phenotyping, or research software. [Get in touch ↗](mailto:tandukar.nirwan@gmail.com)
+<div align="center">
+
+| 📚 Literature | 🎯 Model Performance | 📦 Ecosystem |
+| :---: | :---: | :---: |
+| **54,000 papers** | **98% parsing accuracy** | **3 R packages** |
+
+**Research Question → Literature → Design → Simulation → Analysis**
+
+</div>
+
+- Fine-tuned Qwen2.5 models using LoRA.
+- Scientific information extraction from open-access literature.
+- Literature-grounded experimental design.
+- Statistical simulation and automated analysis.
+- Integrated R packages: **Biodes**, **SimItAll**, and **Bioana**.
+
+<div align="center">
+
+[![Launch BioCore](https://img.shields.io/badge/Launch_BioCore-7C3AED?style=for-the-badge&logo=rocket&logoColor=white)](https://nirwantandukar-biocore.share.connect.posit.cloud)
+
+</div>
+
+---
